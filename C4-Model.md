@@ -1,8 +1,10 @@
 # C4 Model — Phone Store Project
 
-> **Phiên bản:** 1.0
-> ---
-> **Ngày cập nhật:** 11/02/2026
+> **Phiên bản:** 1.1
+>
+> **Ngày cập nhật:** 13/02/2026
+>
+> **Kiến trúc:** N-layered architecture
 
 ## 1. System Context Diagram
 
@@ -29,7 +31,7 @@ C4Context
     Rel(storeSystem, azure, "Đọc/ghi dữ liệu")
     Rel(storeSystem, gmail, "Gửi email")
     Rel(gmail, customer, "Gửi email")
-    BiRel(sepay, storeSystem, "Tạo QR, webhook")
+    BiRel(sepay, storeSystem, "Yêu cầu thanh toán")
     Rel(customer, sepay, "Thanh toán")
 
 
@@ -45,8 +47,6 @@ C4Context
 
     UpdateLayoutConfig($c4ShapeInRow="3")
 ```
-***
-
 
 ## 2. Container Diagram
 
@@ -84,7 +84,7 @@ C4Container
     Rel(springAPI, azureBlob, "Upload/download ảnh", "Azure SDK / HTTPS")
     Rel(springAPI, gmail, "Gửi email xác nhận", "SMTP / TLS")
     Rel(gmail, customer, "Gửi email xác nhận", "SMTP / TLS")
-    BiRel(sepay, springAPI, "Webhook thanh toán", "HTTPS POST")
+    BiRel(sepay, springAPI, "Yêu cầu thanh toán", "HTTPS POST")
     Rel(customer, sepay, "Thanh toán", "HTTPS / TLS")
 
     UpdateRelStyle(guest, reactSPA, $offsetX="-50", $offsetY="-150")
