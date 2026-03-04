@@ -1,1 +1,1 @@
-Welcome to the jojo-rms-api wiki!
+Welcome to the store-project wiki!
