@@ -2,50 +2,55 @@
 
 ## I. Guest (Khách hàng vãng lai)
 
-| Mã   | Chức năng                         | Ghi chú                                                |
-|------|-----------------------------------|--------------------------------------------------------|
-| G-01 | Xem trang chủ                     |                                                        |
-| G-02 | Xem danh sách sản phẩm            |                                                        |
-| G-03 | Tìm kiếm, lọc và sắp xếp sản phẩm | Lọc theo danh mục từ sidebar; tìm kiếm theo tên và giá |
-| G-04 | Xem chi tiết sản phẩm             |                                                        |
-| G-05 | Xem đánh giá sản phẩm             |                                                        |
-| G-06 | Thêm sản phẩm vào giỏ hàng        | Phải chọn size trước khi thêm                          |
-| G-07 | Xem giỏ hàng                      |                                                        |
-| G-08 | Cập nhật số lượng trong giỏ hàng  |                                                        |
-| G-09 | Xóa sản phẩm khỏi giỏ hàng        |                                                        |
-| G-10 | Đăng ký tài khoản                 | Gửi email xác thực sau khi đăng ký thành công          |
-| G-11 | Quên mật khẩu                     | Gửi email đặt lại mật khẩu                             |
+| Mã      | Chức năng                        | Ghi chú                                                                                     |
+|---------|----------------------------------|---------------------------------------------------------------------------------------------|
+| G-01    | Xem trang chủ                    | Hiển thị sản phẩm nổi bật, sản phẩm mới                                                     |
+| G-03    | Tìm kiếm sản phẩm                | Hiển thị danh sách sản phẩm có phân trang                                                   |
+| G-03.01 | Xem danh sách sản phẩm           | Khi tìm kiếm không có nội dung thì hiển thị toàn bộ danh sách sản phẩm                      |
+| G-03.02 | Tìm kiếm sản phẩm theo tên       |                                                                                             |
+| G-03.03 | Tìm kiếm sản phẩm theo giá       |                                                                                             |
+| G-03.04 | Lọc sản phẩm theo danh mục       | Lọc theo danh mục từ sidebar/navbar                                                         |
+| G-03.05 | Sắp xếp sản phẩm                 | Sắp xếp danh sách sản phẩm theo tên, theo giá, mới nhất                                     |
+| G-04    | Xem chi tiết sản phẩm            | Hiển thị thông tin kèm hình ảnh sản phẩm, số điểm đánh giá, đánh giá nổi bật                |
+| G-05    | Xem đánh giá sản phẩm            | Hiển thị tất cả đánh giá về sản phẩm cụ thể, có thể lọc và sắp xếp theo số điểm             |
+| G-06    | Quản lý giỏ hàng                 |                                                                                             |
+| G-06.01 | Thêm sản phẩm vào giỏ hàng       | Phải chọn size trước khi thêm                                                               |
+| G-06.02 | Xem giỏ hàng                     | Hiện số lượng trên biểu tượng giỏ hàng, cập nhật lại số lượng khi có thay đổi               |
+| G-06.03 | Cập nhật số lượng trong giỏ hàng |                                                                                             |
+| G-06.04 | Xóa sản phẩm khỏi giỏ hàng       |                                                                                             |
+| G-10    | Đăng ký tài khoản                | Gửi email xác thực sau khi đăng ký thành công, chỉ hỏi email và mật khẩu                    |
+| G-11    | Quên mật khẩu                    | Gửi email đặt lại mật khẩu, người dùng click vào link hoặc nhập OTP để đặt lại mật khẩu mới |
 
 ## II. Customer (Khách hàng đã đăng nhập)
 
 *Kế thừa toàn bộ chức năng của Guest.*
 
-| Mã   | Chức năng                             | Ghi chú                                              |
-|------|---------------------------------------|------------------------------------------------------|
-| C-01 | Đăng nhập                             |                                                      |
-| C-02 | Đăng xuất                             |                                                      |
-| C-03 | Checkout (Đặt hàng)                   |                                                      |
-| C-04 | Áp dụng mã giảm giá                   | Thực hiện trong luồng Checkout                       |
-| C-05 | Thanh toán trực tuyến                 |                                                      |
-| C-06 | Nhận email xác nhận đơn hàng          | Tự động sau khi thanh toán thành công                |
-| C-07 | Xem lịch sử đơn hàng                  |                                                      |
-| C-08 | Xem chi tiết đơn hàng                 |                                                      |
-| C-09 | Hủy đơn hàng                          | Chỉ được hủy khi đơn chưa được xử lý                 |
-| C-10 | Yêu cầu hoàn trả                      | Chỉ được yêu cầu khi đơn đã giao thành công          |
-| C-11 | Xem trạng thái yêu cầu hoàn trả       |                                                      |
-| C-12 | Xem thông tin cá nhân                 |                                                      |
-| C-13 | Cập nhật thông tin cá nhân            |                                                      |
-| C-14 | Đổi mật khẩu                          |                                                      |
-| C-15 | Xem danh sách địa chỉ giao hàng       |                                                      |
-| C-16 | Thêm địa chỉ giao hàng                |                                                      |
-| C-17 | Cập nhật địa chỉ giao hàng            |                                                      |
-| C-18 | Xóa địa chỉ giao hàng                 |                                                      |
-| C-19 | Xem danh sách sản phẩm yêu thích      |                                                      |
-| C-20 | Thêm sản phẩm vào danh sách yêu thích |                                                      |
-| C-21 | Xóa sản phẩm khỏi danh sách yêu thích |                                                      |
-| C-22 | Viết đánh giá sản phẩm                | Chỉ được đánh giá sản phẩm đã mua và đã nhận hàng    |
-| C-23 | Chat tư vấn realtime                  |                                                      |
-| C-24 | Nhận thông báo realtime               | Thông báo cập nhật trạng thái đơn hàng, tin nhắn mới |
+| Mã      | Chức năng                             | Ghi chú                                              |
+|---------|---------------------------------------|------------------------------------------------------|
+| C-01    | Đăng nhập                             | Sử dụng email để đăng nhập                           |
+| C-02    | Đăng xuất                             |                                                      |
+| C-03    | Checkout (Đặt hàng)                   |                                                      |
+| C-03.01 | Áp dụng mã giảm giá                   | Thực hiện trong luồng Checkout                       |
+| C-03.02 | Thanh toán trực tuyến                 |                                                      |
+| C-06    | Nhận email xác nhận đơn hàng          | Tự động sau khi thanh toán thành công                |
+| C-07    | Xem lịch sử đơn hàng                  |                                                      |
+| C-08    | Xem chi tiết đơn hàng                 |                                                      |
+| C-09    | Hủy đơn hàng                          | Chỉ được hủy khi đơn chưa được xử lý                 |
+| C-10    | Yêu cầu hoàn trả                      | Chỉ được yêu cầu khi đơn đã giao thành công          |
+| C-11    | Xem trạng thái yêu cầu hoàn trả       |                                                      |
+| C-12    | Xem thông tin cá nhân                 |                                                      |
+| C-13    | Cập nhật thông tin cá nhân            |                                                      |
+| C-14    | Đổi mật khẩu                          |                                                      |
+| C-15    | Xem danh sách địa chỉ giao hàng       |                                                      |
+| C-16    | Thêm địa chỉ giao hàng                |                                                      |
+| C-17    | Cập nhật địa chỉ giao hàng            |                                                      |
+| C-18    | Xóa địa chỉ giao hàng                 |                                                      |
+| C-19    | Xem danh sách sản phẩm yêu thích      |                                                      |
+| C-20    | Thêm sản phẩm vào danh sách yêu thích |                                                      |
+| C-21    | Xóa sản phẩm khỏi danh sách yêu thích |                                                      |
+| C-22    | Viết đánh giá sản phẩm                | Chỉ được đánh giá sản phẩm đã mua và đã nhận hàng    |
+| C-23    | Chat tư vấn realtime                  |                                                      |
+| C-24    | Nhận thông báo realtime               | Thông báo cập nhật trạng thái đơn hàng, tin nhắn mới |
 
 ## III. Employee (Nhân viên bán hàng)
 
@@ -135,15 +140,16 @@
 
 ## V. Hệ thống
 
-| Mã   | Chức năng                    | Ghi chú                         |
-|------|------------------------------|---------------------------------|
-| S-01 | Xác thực JWT                 |                                 |
-| S-02 | Quản lý session qua Redis    |                                 |
-| S-03 | Caching dữ liệu Redis        |                                 |
-| S-04 | Rate Limiting (Server)       |                                 |
-| S-05 | Rate Limiter (Client)        |                                 |
-| S-06 | Gửi email qua Gmail SMTP     | Dùng cho G-10, G-11, C-06       |
-| S-07 | Retry & Circuit Breaker      |                                 |
-| S-08 | WebSocket (Chat + Thông báo) | Dùng cho C-23, C-24, E-13, E-14 |
-| S-09 | Lưu trữ Azure Blob Storage   | Dùng cho A-06                   |
-| S-10 | Tính phí vận chuyển          |                                 |
+| Mã   | Chức năng                    | Ghi chú                                              |
+|------|------------------------------|------------------------------------------------------|
+| S-01 | Xác thực JWT                 |                                                      |
+| S-02 | Quản lý session qua Redis    |                                                      |
+| S-03 | Caching dữ liệu Redis        |                                                      |
+| S-04 | Rate Limiting (Server)       |                                                      |
+| S-05 | Rate Limiter (Client)        |                                                      |
+| S-06 | Gửi email qua Gmail SMTP     | Dùng cho G-07, G-08, C-06                            |
+| S-07 | Retry & Circuit Breaker      |                                                      |
+| S-08 | WebSocket (Chat + Thông báo) | Dùng cho C-23, C-24, E-13, E-14                      |
+| S-09 | Lưu trữ Azure Blob Storage   | Dùng cho A-06                                        |
+| S-10 | Tính phí vận chuyển          |                                                      |
+| S-11 | Sử dụng transaction          | Các thao tác ghi quan trọng phải sử dụng transaction |
