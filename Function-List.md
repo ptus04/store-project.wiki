@@ -10,7 +10,6 @@
 | G-04 | Lọc sản phẩm theo danh mục       | Lọc theo danh mục từ sidebar/navbar                                                                                    |
 | G-05 | Xem chi tiết sản phẩm            | Hiển thị thông tin kèm hình ảnh sản phẩm, số điểm đánh giá, đánh giá nổi bật                                           |
 | G-06 | Xem đánh giá sản phẩm            | Hiển thị tất cả đánh giá về sản phẩm cụ thể, có thể lọc và sắp xếp theo số điểm                                        |
-|      | Quản lý giỏ hàng                 |                                                                                                                        |
 | G-07 | Thêm sản phẩm vào giỏ hàng       | Phải chọn size trước khi thêm                                                                                          |
 | G-08 | Xem giỏ hàng                     | Hiện số lượng trên biểu tượng giỏ hàng, cập nhật lại số lượng khi có thay đổi                                          |
 | G-09 | Cập nhật số lượng trong giỏ hàng |                                                                                                                        |
