@@ -24,7 +24,7 @@
 
 | Mã   | Chức năng                             | Ghi chú                                              |
 |------|---------------------------------------|------------------------------------------------------|
-| C-01 | Đăng nhập                             | Sử dụng email để đăng nhập                           |
+| C-01 | Đăng nhập                             | Sử dụng email/số điện thoại để đăng nhập             |
 | C-02 | Đăng xuất                             |                                                      |
 | C-03 | Checkout (Đặt hàng)                   |                                                      |
 | C-04 | Thanh toán trực trực tiếp (COD)       |                                                      |
@@ -144,7 +144,7 @@
 | S-03 | Caching dữ liệu Redis        |                                                      |
 | S-04 | Rate Limiting (Server)       |                                                      |
 | S-05 | Rate Limiter (Client)        |                                                      |
-| S-06 | Gửi email qua Gmail SMTP     | Dùng cho G-07, G-08, C-06                            |
+| S-06 | Gửi email qua Gmail SMTP     | Dùng cho G-10, G-11, C-06                            |
 | S-07 | Retry & Circuit Breaker      |                                                      |
 | S-08 | WebSocket (Chat + Thông báo) | Dùng cho C-23, C-24, E-13, E-14                      |
 | S-09 | Lưu trữ Azure Blob Storage   | Dùng cho A-06                                        |
