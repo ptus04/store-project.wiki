@@ -136,16 +136,17 @@
 
 ## V. Hệ thống
 
-| Mã   | Chức năng                    | Ghi chú                                              |
-|------|------------------------------|------------------------------------------------------|
-| S-01 | Xác thực JWT                 |                                                      |
-| S-02 | Quản lý session qua Redis    |                                                      |
-| S-03 | Caching dữ liệu Redis        |                                                      |
-| S-04 | Rate Limiting (Server)       |                                                      |
-| S-05 | Rate Limiter (Client)        |                                                      |
-| S-06 | Gửi email qua Gmail SMTP     | Dùng cho G-10, G-11, C-06                            |
-| S-07 | Retry & Circuit Breaker      |                                                      |
-| S-08 | WebSocket (Chat + Thông báo) | Dùng cho C-23, C-24, E-13, E-14                      |
-| S-09 | Lưu trữ Azure Blob Storage   | Dùng cho A-06                                        |
-| S-10 | Tính phí vận chuyển          |                                                      |
-| S-11 | Sử dụng transaction          | Các thao tác ghi quan trọng phải sử dụng transaction |
+| Mã   | Chức năng                                   | Ghi chú                                              |
+|------|---------------------------------------------|------------------------------------------------------|
+| S-01 | Xác thực JWT                                |                                                      |
+| S-02 | Quản lý session qua Redis                   |                                                      |
+| S-03 | Caching dữ liệu Redis                       |                                                      |
+| S-04 | Rate Limiting (Server)                      |                                                      |
+| S-05 | Rate Limiter (Client)                       |                                                      |
+| S-06 | Gửi email xác thực, quên mật khẩu, đơn hàng | Dùng cho G-10, G-11, C-06                            |
+| S-06 | Gửi mã xác thực qua SMS                     | Dùng cho G-10, G-11                                  |
+| S-07 | Retry & Circuit Breaker                     |                                                      |
+| S-08 | WebSocket (Chat + Thông báo)                | Dùng cho C-23, C-24, E-13, E-14                      |
+| S-09 | Lưu trữ Azure Blob Storage                  | Dùng cho A-06                                        |
+| S-10 | Tính phí vận chuyển                         |                                                      |
+| S-11 | Sử dụng transaction                         | Các thao tác ghi quan trọng phải sử dụng transaction |
