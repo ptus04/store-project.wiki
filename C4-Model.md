@@ -8,8 +8,8 @@ C4Context
     Person(guest, "Guest", "Khách vãng lai")
     Person(customer, "Customer", "Khách hàng đã đăng ký")
     Person(employee, "Employee", "Nhân viên bán hàng")
-    Person(admin, "Admin", "Quản trị viên / Quản lý cửa hàng")
-    System(storeSystem, "Phone Store System", "Hệ thống E-commerce Bán điện thoại")
+    Person(admin, "Admin", "Chủ cửa hàng")
+    System(storeSystem, "Store System", "Hệ thống E-commerce Bán thời trang")
     System_Ext(sepay, "SePay Payment Gateway", "Cổng thanh toán")
     System_Ext(gmail, "Gmail SMTP Service", "Dịch vụ email")
     System_Ext(azure, "Azure Managed Services", "CSDL, Object storage, Cache")
@@ -17,7 +17,7 @@ C4Context
     Rel(customer, storeSystem, "Đặt hàng, chat")
     Rel(employee, storeSystem, "Xử lý đơn hàng, chat tư vấn")
     Rel(admin, storeSystem, "Quản lý sản phẩm")
-    Rel(storeSystem, azure, "Đọc/ghi dữ liệu")
+    Rel(storeSystem, azure, "Lưu trữ dữ liệu")
     Rel(storeSystem, gmail, "Gửi email")
     Rel(sepay, storeSystem, "Gửi Webhook thanh toán")
     UpdateRelStyle(guest, storeSystem, $offsetX="-75")
@@ -40,11 +40,11 @@ C4Container
     Person(guest, "Guest", "Khách vãng lai")
     Person(customer, "Customer", "Khách hàng đã đăng ký")
     Person(employee, "Employee", "Nhân viên bán hàng")
-    Person(admin, "Admin", "Quản trị viên / Quản lý cửa hàng")
+    Person(admin, "Admin", "Chủ cửa hàng")
 
-    System_Boundary(storeSystem, "Phone Store System") {
-        Container(reactSPA, "Store Web (SPA)", "React and TypeScript", "Giao diện khách hàng")
-        Container(springAPI, "Store Server", "Spring Boot with Thymeleaf", "Giao diện Quản lý / Nhân viên và REST API Server cho SPA")
+    System_Boundary(storeSystem, "Store System") {
+        Container(reactSPA, "Store Web (Frontend)", "React and TypeScript", "Giao diện web")
+        Container(springAPI, "Store Server (Backend)", "Spring Boot", "REST API Server")
     }
 
     System_Ext(sepay, "SePay Payment Gateway", "Cổng thanh toán")
@@ -52,7 +52,7 @@ C4Container
 
     System_Boundary(azure, "Azure Managed Services") {
         ContainerDb_Ext(azureMySQL, "SQL Database", "Azure Database for MySQL", "Cơ sở dữ liệu")
-        ContainerDb_Ext(azureBlob, "Object storage", "Azure Blob Storage", "Lưu trữ hình ảnh, video")
+        ContainerDb_Ext(azureBlob, "Object storage", "Azure Blob Storage", "Lưu trữ hình ảnh")
         ContainerDb_Ext(azureRedis, "Shared Storage", "Azure Cache for Redis", "Lưu trữ Cache / Session")
     }
 
@@ -60,17 +60,17 @@ C4Container
     Rel(customer, reactSPA, "Đặt hàng, chat", "HTTPS / WSS")
     Rel(employee, springAPI, "Xử lý đơn hàng, chat tư vấn", "HTTPS / WSS")
     Rel(admin, springAPI, "Quản lý sản phẩm", "HTTPS / WSS")
-    BiRel(reactSPA, springAPI, "Gọi REST API + WebSocket", "HTTPS / WSS")
-    Rel(springAPI, azureRedis, "Session, cache, JWT blacklist", "TLS")
-    Rel(springAPI, azureMySQL, "CRUD dữ liệu", "JDBC / TLS")
-    Rel(springAPI, azureBlob, "Upload/download ảnh", "Azure SDK / HTTPS")
-    Rel(springAPI, gmail, "Gửi email xác nhận", "SMTP / TLS")
+    BiRel(reactSPA, springAPI, "Gọi REST API", "HTTPS")
+    Rel(springAPI, azureRedis, "Session, cache", "HTTPS")
+    Rel(springAPI, azureMySQL, "CRUD dữ liệu", "JDBC / ORM")
+    Rel(springAPI, azureBlob, "Upload/download hình ảnh", "Azure SDK / HTTPS")
+    Rel(springAPI, gmail, "Gửi email xác nhận", "SMTP")
     Rel(sepay, springAPI, "Gửi Webhook thanh toán", "HTTPS POST")
     UpdateRelStyle(guest, reactSPA, $offsetX="-50", $offsetY="-150")
     UpdateRelStyle(customer, reactSPA, $offsetX="50", $offsetY="-150")
     UpdateRelStyle(employee, springAPI, $offsetX="-25", $offsetY="-150")
     UpdateRelStyle(admin, springAPI, $offsetX="100", $offsetY="-150")
-    UpdateRelStyle(reactSPA, springAPI, $offsetX="-75", $offsetY="-50")
+    UpdateRelStyle(reactSPA, springAPI, $offsetX="-40", $offsetY="-50")
     UpdateRelStyle(springAPI, azureRedis, $offsetX="-200", $offsetY="175")
     UpdateRelStyle(springAPI, azureMySQL, $offsetX="-125", $offsetY="85")
     UpdateRelStyle(springAPI, azureBlob, $offsetX="-75", $offsetY="60")
