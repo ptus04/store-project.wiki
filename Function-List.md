@@ -26,7 +26,6 @@
 | C-01 | Đăng nhập                             | Sử dụng email/số điện thoại để đăng nhập             |
 | C-02 | Đăng xuất                             |                                                      |
 | C-03 | Checkout (Đặt hàng)                   |                                                      |
-| C-04 | Thanh toán trực trực tiếp (COD)       |                                                      |
 | C-05 | Thanh toán trực tuyến                 |                                                      |
 | C-06 | Nhận email xác nhận đơn hàng          | Tự động sau khi thanh toán thành công                |
 | C-07 | Xem lịch sử đơn hàng                  |                                                      |
@@ -41,9 +40,6 @@
 | C-16 | Thêm địa chỉ giao hàng                |                                                      |
 | C-17 | Cập nhật địa chỉ giao hàng            |                                                      |
 | C-18 | Xóa địa chỉ giao hàng                 |                                                      |
-| C-19 | Xem danh sách sản phẩm yêu thích      |                                                      |
-| C-20 | Thêm sản phẩm vào danh sách yêu thích |                                                      |
-| C-21 | Xóa sản phẩm khỏi danh sách yêu thích |                                                      |
 | C-22 | Viết đánh giá sản phẩm                | Chỉ được đánh giá sản phẩm đã mua và đã nhận hàng    |
 | C-23 | Chat tư vấn realtime                  |                                                      |
 | C-24 | Nhận thông báo realtime               | Thông báo cập nhật trạng thái đơn hàng, tin nhắn mới |
