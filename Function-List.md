@@ -21,28 +21,28 @@
 
 *Kế thừa toàn bộ chức năng của Guest.*
 
-| Mã   | Chức năng                             | Ghi chú                                              |
-|------|---------------------------------------|------------------------------------------------------|
-| C-01 | Đăng nhập                             | Sử dụng email/số điện thoại để đăng nhập             |
-| C-02 | Đăng xuất                             |                                                      |
-| C-03 | Checkout (Đặt hàng)                   |                                                      |
-| C-05 | Thanh toán trực tuyến                 |                                                      |
-| C-06 | Nhận email xác nhận đơn hàng          | Tự động sau khi thanh toán thành công                |
-| C-07 | Xem lịch sử đơn hàng                  |                                                      |
-| C-08 | Xem chi tiết đơn hàng                 |                                                      |
-| C-09 | Hủy đơn hàng                          | Chỉ được hủy khi đơn chưa được xử lý                 |
-| C-10 | Yêu cầu hoàn trả                      | Chỉ được yêu cầu khi đơn đã giao thành công          |
-| C-11 | Xem trạng thái yêu cầu hoàn trả       |                                                      |
-| C-12 | Xem thông tin cá nhân                 |                                                      |
-| C-13 | Cập nhật thông tin cá nhân            |                                                      |
-| C-14 | Đổi mật khẩu                          |                                                      |
-| C-15 | Xem danh sách địa chỉ giao hàng       |                                                      |
-| C-16 | Thêm địa chỉ giao hàng                |                                                      |
-| C-17 | Cập nhật địa chỉ giao hàng            |                                                      |
-| C-18 | Xóa địa chỉ giao hàng                 |                                                      |
-| C-22 | Viết đánh giá sản phẩm                | Chỉ được đánh giá sản phẩm đã mua và đã nhận hàng    |
-| C-23 | Chat tư vấn realtime                  |                                                      |
-| C-24 | Nhận thông báo realtime               | Thông báo cập nhật trạng thái đơn hàng, tin nhắn mới |
+| Mã   | Chức năng                       | Ghi chú                                              |
+|------|---------------------------------|------------------------------------------------------|
+| C-01 | Đăng nhập                       | Sử dụng email/số điện thoại để đăng nhập             |
+| C-02 | Đăng xuất                       |                                                      |
+| C-03 | Checkout (Đặt hàng)             |                                                      |
+| C-05 | Thanh toán trực tuyến           |                                                      |
+| C-06 | Nhận email xác nhận đơn hàng    | Tự động sau khi thanh toán thành công                |
+| C-07 | Xem lịch sử đơn hàng            |                                                      |
+| C-08 | Xem chi tiết đơn hàng           |                                                      |
+| C-09 | Hủy đơn hàng                    | Chỉ được hủy khi đơn chưa được xử lý                 |
+| C-10 | Yêu cầu hoàn trả                | Chỉ được yêu cầu khi đơn đã giao thành công          |
+| C-11 | Xem trạng thái yêu cầu hoàn trả |                                                      |
+| C-12 | Xem thông tin cá nhân           |                                                      |
+| C-13 | Cập nhật thông tin cá nhân      |                                                      |
+| C-14 | Đổi mật khẩu                    |                                                      |
+| C-15 | Xem danh sách địa chỉ giao hàng |                                                      |
+| C-16 | Thêm địa chỉ giao hàng          |                                                      |
+| C-17 | Cập nhật địa chỉ giao hàng      |                                                      |
+| C-18 | Xóa địa chỉ giao hàng           |                                                      |
+| C-22 | Viết đánh giá sản phẩm          | Chỉ được đánh giá sản phẩm đã mua và đã nhận hàng    |
+| C-23 | Chat tư vấn realtime            |                                                      |
+| C-24 | Nhận thông báo realtime         | Thông báo cập nhật trạng thái đơn hàng, tin nhắn mới |
 
 ## III. Employee (Nhân viên bán hàng)
 
@@ -122,13 +122,11 @@
 
 ### 4.6. Thống kê & Marketing
 
-| Mã   | Chức năng                 | Ghi chú                                               |
-|------|---------------------------|-------------------------------------------------------|
-| A-29 | Xem Dashboard thống kê    |                                                       |
-| A-30 | Xem danh sách mã giảm giá |                                                       |
-| A-31 | Thêm mã giảm giá          |                                                       |
-| A-32 | Cập nhật mã giảm giá      |                                                       |
-| A-33 | Xóa mã giảm giá           | Xóa vĩnh viễn; đơn hàng đã áp dụng không bị ảnh hưởng |
+| Mã   | Chức năng                  | Ghi chú |
+|------|----------------------------|---------|
+| A-29 | Xem Dashboard thống kê     |         |
+| A-30 | Xem danh sách mã giảm giá  |         |
+| A-32 | Cập nhật giảm giá sản phẩm |         |
 
 ## V. Hệ thống
 
