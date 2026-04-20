@@ -14,8 +14,8 @@
 | G-08 | Xem giỏ hàng                     | Hiện số lượng trên biểu tượng giỏ hàng, cập nhật lại số lượng khi có thay đổi                                          |
 | G-09 | Cập nhật số lượng trong giỏ hàng |                                                                                                                        |
 | G-10 | Xóa sản phẩm khỏi giỏ hàng       |                                                                                                                        |
-| G-10 | Đăng ký tài khoản                | Gửi email xác thực sau khi đăng ký thành công, chỉ hỏi email và mật khẩu                                               |
-| G-11 | Quên mật khẩu                    | Gửi email đặt lại mật khẩu, người dùng click vào link hoặc nhập OTP để đặt lại mật khẩu mới                            |
+| G-11 | Đăng ký tài khoản                | Gửi email xác thực sau khi đăng ký thành công, chỉ hỏi email và mật khẩu                                               |
+| G-12 | Quên mật khẩu                    | Gửi email đặt lại mật khẩu, người dùng click vào link hoặc nhập OTP để đặt lại mật khẩu mới                            |
 
 ## II. Customer (Khách hàng đã đăng nhập)
 
@@ -25,7 +25,7 @@
 |------|---------------------------------|------------------------------------------------------|
 | C-01 | Đăng nhập                       | Sử dụng email/số điện thoại để đăng nhập             |
 | C-02 | Đăng xuất                       |                                                      |
-| C-03 | Checkout (Đặt hàng)             |                                                      |
+| C-03 | Đặt hàng                        |                                                      |
 | C-05 | Thanh toán trực tuyến           |                                                      |
 | C-06 | Nhận email xác nhận đơn hàng    | Tự động sau khi thanh toán thành công                |
 | C-07 | Xem lịch sử đơn hàng            |                                                      |
