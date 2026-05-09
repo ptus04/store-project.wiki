@@ -8,8 +8,7 @@
 | G-02 | Xem danh sách sản phẩm     | Hiển thị tất cả sản phẩm, có phân trang, cho phép sắp xếp danh sách sản phẩm theo tên, theo giá, mới nhất              |
 | G-03 | Tìm kiếm sản phẩm theo tên | Hiển thị tất cả sản phẩm lọc theo tên, có phân trang, cho phép sắp xếp danh sách sản phẩm theo tên, theo giá, mới nhất |
 | G-04 | Lọc sản phẩm theo danh mục | Lọc theo danh mục từ sidebar/navbar                                                                                    |
-| G-05 | Xem chi tiết sản phẩm      | Hiển thị thông tin kèm hình ảnh sản phẩm, số điểm đánh giá, đánh giá nổi bật                                           |
-| G-06 | Xem đánh giá sản phẩm      | Hiển thị tất cả đánh giá về sản phẩm cụ thể, có thể lọc và sắp xếp theo số điểm                                        |
+| G-05 | Xem chi tiết sản phẩm      | Hiển thị thông tin kèm hình ảnh sản phẩm, số điểm đánh giá, đánh giá nổi bật                                           |                                       |
 | G-07 | Quản lý giỏ hàng           | Bao gồm: xem, thêm, xóa, cập nhật số lượng sản phẩm trong giỏ hàng                                                     |
 | G-08 | Đăng ký tài khoản          | Gửi email xác thực sau khi đăng ký thành công, chỉ hỏi email và mật khẩu                                               |
 | G-09 | Quên mật khẩu              | Gửi email đặt lại mật khẩu, người dùng click vào link hoặc nhập OTP để đặt lại mật khẩu mới                            |
@@ -37,9 +36,7 @@
 | C-16 | Thêm địa chỉ giao hàng          |                                                      |
 | C-17 | Cập nhật địa chỉ giao hàng      |                                                      |
 | C-18 | Xóa địa chỉ giao hàng           |                                                      |
-| C-22 | Viết đánh giá sản phẩm          | Chỉ được đánh giá sản phẩm đã mua và đã nhận hàng    |
 | C-23 | Chat tư vấn realtime            |                                                      |
-| C-24 | Nhận thông báo realtime         | Thông báo cập nhật trạng thái đơn hàng, tin nhắn mới |
 
 ## III. Employee (Nhân viên bán hàng)
 
@@ -122,7 +119,6 @@
 | Mã   | Chức năng                  | Ghi chú |
 |------|----------------------------|---------|
 | A-29 | Xem Dashboard thống kê     |         |
-| A-30 | Xem danh sách mã giảm giá  |         |
 | A-32 | Cập nhật giảm giá sản phẩm |         |
 
 ## V. Hệ thống
