@@ -119,11 +119,11 @@
 
 ### 4.6. Thống kê & Marketing
 
-| Mã   | Chức năng                  | Ghi chú |
-|------|----------------------------|---------|
-| A-29 | Xem Dashboard thống kê     |         |
-| A-30 | Xem danh sách mã giảm giá  |         |
-| A-32 | Cập nhật giảm giá sản phẩm |         |
+| Mã       | Chức năng                     | Ghi chú |
+|----------|-------------------------------|---------|
+| A-29     | Xem Dashboard thống kê        |         |
+| ~~A-30~~ | ~~Xem danh sách mã giảm giá~~ |         |
+| A-32     | Cập nhật giảm giá sản phẩm    |         |
 
 ## V. Hệ thống
 
