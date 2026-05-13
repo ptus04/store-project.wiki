@@ -36,7 +36,7 @@
 | C-17     | Cập nhật địa chỉ giao hàng      |                                             |
 | C-18     | Xóa địa chỉ giao hàng           |                                             |
 | C-19     | Tìm kiếm đơn hàng               |                                             |
-| C-23     | Chat tư vấn realtime            |                                             |
+| **C-23** | Chat tư vấn realtime            |                                             |
 
 ## III. Employee (Nhân viên bán hàng)
 
@@ -111,11 +111,11 @@
 
 ### 4.5. Misc
 
-| Mã   | Chức năng              | Ghi chú |
-|------|------------------------|---------|
-| A-27 | Xem profile admin      |         |
-| A-28 | Cập nhật profile admin |         |
-| A-29 | Xem Dashboard thống kê |         |
+| Mã       | Chức năng              | Ghi chú |
+|----------|------------------------|---------|
+| A-27     | Xem profile admin      |         |
+| A-28     | Cập nhật profile admin |         |
+| **A-29** | Xem Dashboard thống kê |         |
 
 ## V. Hệ thống
 
@@ -127,8 +127,8 @@
 | S-04     | Rate Limiting (Server)                      |                                                      |
 | S-05     | Rate Limiter (Client)                       |                                                      |
 | S-06     | Gửi email xác thực, quên mật khẩu, đơn hàng | Dùng cho G-10, G-11, C-06                            |
-| ~~S-07~~ | Gửi mã xác thực qua SMS                     | Dùng cho G-10, G-11                                  |
+| ~~S-07~~ | ~~Gửi mã xác thực qua SMS~~                 | ~~Dùng cho G-10, G-11~~                              |
 | S-08     | Retry & Circuit Breaker                     |                                                      |
 | S-09     | WebSocket (Chat + Thông báo)                | Dùng cho C-23, C-24, E-13, E-14                      |
-| ~~S-10~~ | Lưu trữ Azure Blob Storage                  | Dùng cho A-06                                        |
+| ~~S-10~~ | ~~Lưu trữ Azure Blob Storage~~              | ~~Dùng cho A-06~~                                    |
 | S-11     | Sử dụng transaction                         | Các thao tác ghi quan trọng phải sử dụng transaction |
