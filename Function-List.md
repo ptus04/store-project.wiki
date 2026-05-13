@@ -4,15 +4,15 @@
 
 | Mã       | Chức năng                  | Ghi chú                                                                                                                |
 |----------|----------------------------|------------------------------------------------------------------------------------------------------------------------|
-| G-01     | Xem trang chủ              | Hiển thị sản phẩm nổi bật, sản phẩm mới                                                                                |
-| G-02     | Xem danh sách sản phẩm     | Hiển thị tất cả sản phẩm, có phân trang, cho phép sắp xếp danh sách sản phẩm theo tên, theo giá, mới nhất              |
+| ~~G-01~~ | Xem trang chủ              | Hiển thị sản phẩm nổi bật, sản phẩm mới                                                                                |
+| ~~G-02~~ | Xem danh sách sản phẩm     | Hiển thị tất cả sản phẩm, có phân trang, cho phép sắp xếp danh sách sản phẩm theo tên, theo giá, mới nhất              |
 | G-03     | Tìm kiếm sản phẩm theo tên | Hiển thị tất cả sản phẩm lọc theo tên, có phân trang, cho phép sắp xếp danh sách sản phẩm theo tên, theo giá, mới nhất |
-| G-04     | Lọc sản phẩm theo danh mục | Lọc theo danh mục từ sidebar/navbar                                                                                    |
-| G-05     | Xem chi tiết sản phẩm      | Hiển thị thông tin kèm hình ảnh sản phẩm, số điểm đánh giá, đánh giá nổi bật                                           |
+| ~~G-04~~ | Lọc sản phẩm theo danh mục | Lọc theo danh mục từ sidebar/navbar                                                                                    |
+| ~~G-05~~ | Xem chi tiết sản phẩm      | Hiển thị thông tin kèm hình ảnh sản phẩm, số điểm đánh giá, đánh giá nổi bật                                           |
 | ~~G-06~~ | ~~Xem đánh giá sản phẩm~~  | ~~Hiển thị tất cả đánh giá về sản phẩm cụ thể, có thể lọc và sắp xếp theo số điểm~~                                    |~~
 | G-07     | Quản lý giỏ hàng           | Bao gồm: xem, thêm, xóa, cập nhật số lượng sản phẩm trong giỏ hàng                                                     |
-| G-08     | Đăng ký tài khoản          | Gửi email xác thực sau khi đăng ký thành công, chỉ hỏi email và mật khẩu                                               |
-| G-09     | Quên mật khẩu              | Gửi email đặt lại mật khẩu, người dùng click vào link hoặc nhập OTP để đặt lại mật khẩu mới                            |
+| ~~G-08~~ | Đăng ký tài khoản          | Gửi email xác thực sau khi đăng ký thành công, chỉ hỏi email và mật khẩu                                               |
+| ~~G-09~~ | Quên mật khẩu              | Gửi email đặt lại mật khẩu, người dùng click vào link hoặc nhập OTP để đặt lại mật khẩu mới                            |
 
 ## II. Customer (Khách hàng đã đăng nhập)
 
@@ -20,8 +20,8 @@
 
 | Mã       | Chức năng                       | Ghi chú                                                  |
 |----------|---------------------------------|----------------------------------------------------------|
-| C-01     | Đăng nhập                       | Sử dụng email/số điện thoại để đăng nhập                 |
-| C-02     | Đăng xuất                       |                                                          |
+| ~~C-01~~ | Đăng nhập                       | Sử dụng email/số điện thoại để đăng nhập                 |
+| ~~C-02~~ | Đăng xuất                       |                                                          |
 | C-03     | Đặt hàng                        |                                                          |
 | C-05     | Thanh toán trực tuyến           |                                                          |
 | C-06     | Nhận email xác nhận đơn hàng    | Tự động sau khi thanh toán thành công                    |
@@ -30,9 +30,9 @@
 | C-09     | Hủy đơn hàng                    | Chỉ được hủy khi đơn chưa được xử lý                     |
 | C-10     | Yêu cầu hoàn trả                | Chỉ được yêu cầu khi đơn đã giao thành công              |
 | C-11     | Xem trạng thái yêu cầu hoàn trả |                                                          |
-| C-12     | Xem thông tin cá nhân           |                                                          |
+| ~~C-12~~ | Xem thông tin cá nhân           |                                                          |
 | C-13     | Cập nhật thông tin cá nhân      |                                                          |
-| C-14     | Đổi mật khẩu                    |                                                          |
+| ~~C-14~~ | Đổi mật khẩu                    |                                                          |
 | C-15     | Xem danh sách địa chỉ giao hàng |                                                          |
 | C-16     | Thêm địa chỉ giao hàng          |                                                          |
 | C-17     | Cập nhật địa chỉ giao hàng      |                                                          |
@@ -40,6 +40,7 @@
 | ~~C-22~~ | ~~Viết đánh giá sản phẩm~~      | ~~Chỉ được đánh giá sản phẩm đã mua và đã nhận hàng~~    |
 | C-23     | Chat tư vấn realtime            |                                                          |
 | ~~C-24~~ | ~~Nhận thông báo realtime~~     | ~~Thông báo cập nhật trạng thái đơn hàng, tin nhắn mới~~ |
+| C-25     | Tìm kiếm đơn hàng               |                                                          |
 
 ## III. Employee (Nhân viên bán hàng)
 
@@ -135,9 +136,8 @@
 | S-04     | Rate Limiting (Server)                      |                                                      |
 | S-05     | Rate Limiter (Client)                       |                                                      |
 | S-06     | Gửi email xác thực, quên mật khẩu, đơn hàng | Dùng cho G-10, G-11, C-06                            |
-| S-06     | Gửi mã xác thực qua SMS                     | Dùng cho G-10, G-11                                  |
-| S-07     | Retry & Circuit Breaker                     |                                                      |
-| S-08     | WebSocket (Chat + Thông báo)                | Dùng cho C-23, C-24, E-13, E-14                      |
-| S-09     | Lưu trữ Azure Blob Storage                  | Dùng cho A-06                                        |
-| ~~S-10~~ | ~~Tính phí vận chuyển~~                     |                                                      |
+| ~~S-07~~ | Gửi mã xác thực qua SMS                     | Dùng cho G-10, G-11                                  |
+| S-08     | Retry & Circuit Breaker                     |                                                      |
+| S-09     | WebSocket (Chat + Thông báo)                | Dùng cho C-23, C-24, E-13, E-14                      |
+| ~~S-10~~ | Lưu trữ Azure Blob Storage                  | Dùng cho A-06                                        ||
 | S-11     | Sử dụng transaction                         | Các thao tác ghi quan trọng phải sử dụng transaction |
