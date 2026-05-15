@@ -33,8 +33,8 @@
 | ~~C-14~~ | ~~Đổi mật khẩu~~                |                                             |
 | **C-15** | Xem danh sách địa chỉ giao hàng |                                             |
 | **C-16** | Thêm địa chỉ giao hàng          |                                             |
-| C-17     | Cập nhật địa chỉ giao hàng      |                                             |
-| C-18     | Xóa địa chỉ giao hàng           |                                             |
+| **C-17**     | Cập nhật địa chỉ giao hàng      |                                             |
+| **C-18**     | Xóa địa chỉ giao hàng           |                                             |
 | C-19     | Tìm kiếm đơn hàng               |                                             |
 | **C-23** | Chat tư vấn realtime            |                                             |
 
