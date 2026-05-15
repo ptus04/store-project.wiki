@@ -29,12 +29,12 @@
 | C-10     | Yêu cầu hoàn trả                | Chỉ được yêu cầu khi đơn đã giao thành công |
 | C-11     | Xem trạng thái yêu cầu hoàn trả |                                             |
 | ~~C-12~~ | ~~Xem thông tin cá nhân~~       |                                             |
-| **C-13** | Cập nhật thông tin cá nhân      |                                             |
+| ~~C-13~~ | ~~Cập nhật thông tin cá nhân~~  |                                             |
 | ~~C-14~~ | ~~Đổi mật khẩu~~                |                                             |
 | **C-15** | Xem danh sách địa chỉ giao hàng |                                             |
 | **C-16** | Thêm địa chỉ giao hàng          |                                             |
-| **C-17**     | Cập nhật địa chỉ giao hàng      |                                             |
-| **C-18**     | Xóa địa chỉ giao hàng           |                                             |
+| **C-17** | Cập nhật địa chỉ giao hàng      |                                             |
+| **C-18** | Xóa địa chỉ giao hàng           |                                             |
 | C-19     | Tìm kiếm đơn hàng               |                                             |
 | **C-23** | Chat tư vấn realtime            |                                             |
 
