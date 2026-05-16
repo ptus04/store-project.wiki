@@ -63,23 +63,29 @@
 
 ### 4.1. Quản lý sản phẩm
 
-| Mã       | Chức năng                      | Ghi chú                                               |
-|----------|--------------------------------|-------------------------------------------------------|
-| **A-01** | Xem danh sách sản phẩm         |                                                       |
-| **A-02** | Xem chi tiết sản phẩm          |                                                       |
-| **A-03** | Thêm sản phẩm mới              |                                                       |
-| **A-04** | Cập nhật sản phẩm              |                                                       |
-| **A-05** | Ẩn sản phẩm (xóa mềm)          | Sản phẩm đã có trong đơn hàng cũ vẫn được giữ nguyên  |
-| **A-06** | Thêm hình ảnh sản phẩm         | Lưu trữ trên Azure Blob Storage                       |
-| **A-07** | Xóa hình ảnh sản phẩm          |                                                       |
-| **A-32** | Cập nhật giảm giá sản phẩm     |                                                       |
-| A-08     | Xem danh sách danh mục         |                                                       |
-| A-09     | Thêm danh mục sản phẩm         |                                                       |
-| A-10     | Cập nhật danh mục sản phẩm     |                                                       |
-| A-11     | Ẩn danh mục sản phẩm (xóa mềm) | Danh mục đang có sản phẩm vẫn có thể bị ẩn            |
-| A-12     | Xem danh sách size sản phẩm    |                                                       |
-| A-13     | Thêm size sản phẩm             |                                                       |
-| A-14     | Vô hiệu hóa size sản phẩm      | Không thể vô hiệu hóa nếu size đang có hàng trong kho |
+| Mã       | Chức năng                       | Ghi chú                                               |
+|----------|---------------------------------|-------------------------------------------------------|
+| **A-01** | Xem danh sách sản phẩm          |                                                       |
+| **A-02** | Xem chi tiết sản phẩm           |                                                       |
+| **A-03** | Thêm sản phẩm mới               |                                                       |
+| **A-04** | Cập nhật sản phẩm               |                                                       |
+| **A-05** | Ẩn sản phẩm (xóa mềm)           | Sản phẩm đã có trong đơn hàng cũ vẫn được giữ nguyên  |
+| **A-06** | Thêm hình ảnh sản phẩm          | Lưu trữ trên Azure Blob Storage                       |
+| **A-07** | Xóa hình ảnh sản phẩm           |                                                       |
+| **A-32** | Cập nhật giảm giá sản phẩm      |                                                       |
+| **A-08** | Xem danh sách danh mục          |                                                       |
+| **A-09** | Thêm danh mục sản phẩm          |                                                       |
+| **A-10** | Cập nhật danh mục sản phẩm      |                                                       |
+| **A-11** | Ẩn danh mục sản phẩm            |                                                       |
+| **A-12** | Xem danh sách size sản phẩm     |                                                       |
+| **A-13** | Thêm size sản phẩm              |                                                       |
+| **A-33** | Cập nhật số lượng size sản phẩm |                                                       |
+| **A-14** | Vô hiệu hóa size sản phẩm       | Không thể vô hiệu hóa nếu size đang có hàng trong kho |
+| A-34     | Xem danh sách tin nổi bật       |                                                       |
+| A-35     | Xem chi tiết tin nổi bật        |                                                       |
+| A-36     | Thêm tin nổi bật                |                                                       |
+| A-37     | Cập nhật tin nổi bật            |                                                       |
+| A-38     | Xóa tin nổi bật                 |                                                       |
 
 ### 4.2. Quản lý tài khoản nhân viên / admin
 
