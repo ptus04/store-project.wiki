@@ -95,11 +95,11 @@
 
 ### 4.3. Quản lý khách hàng
 
-| Mã   | Chức năng                | Ghi chú |
-|------|--------------------------|---------|
-| A-21 | Xem danh sách khách hàng |         |
-| A-22 | Xem chi tiết khách hàng  |         |
-| A-23 | Tìm kiếm khách hàng      |         |
+| Mã       | Chức năng                | Ghi chú |
+|----------|--------------------------|---------|
+| **A-21** | Xem danh sách khách hàng |         |
+| **A-22** | Xem chi tiết khách hàng  |         |
+| **A-23** | Tìm kiếm khách hàng      |         |
 
 ### 4.5. Misc
 
