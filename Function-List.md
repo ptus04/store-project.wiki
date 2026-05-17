@@ -17,45 +17,40 @@
 
 *Kế thừa toàn bộ chức năng của Guest.*
 
-| Mã       | Chức năng                       | Ghi chú                                     |
-|----------|---------------------------------|---------------------------------------------|
-| ~~C-01~~ | ~~Đăng nhập~~                   | ~~Sử dụng số điện thoại để đăng nhập~~      |
-| ~~C-02~~ | ~~Đăng xuất~~                   |                                             |
-| **C-03** | Đặt hàng                        | Thanh toán trực tuyến                       |
-| **C-06** | Nhận email xác nhận đơn hàng    | Tự động sau khi thanh toán thành công       |
-| C-07     | Xem lịch sử đơn hàng            |                                             |
-| C-08     | Xem chi tiết đơn hàng           |                                             |
-| C-09     | Hủy đơn hàng                    | Chỉ được hủy khi đơn chưa được xử lý        |
-| C-10     | Yêu cầu hoàn trả                | Chỉ được yêu cầu khi đơn đã giao thành công |
-| C-11     | Xem trạng thái yêu cầu hoàn trả |                                             |
-| ~~C-12~~ | ~~Xem thông tin cá nhân~~       |                                             |
-| ~~C-13~~ | ~~Cập nhật thông tin cá nhân~~  |                                             |
-| ~~C-14~~ | ~~Đổi mật khẩu~~                |                                             |
-| **C-15** | Xem danh sách địa chỉ giao hàng |                                             |
-| **C-16** | Thêm địa chỉ giao hàng          |                                             |
-| **C-17** | Cập nhật địa chỉ giao hàng      |                                             |
-| **C-18** | Xóa địa chỉ giao hàng           |                                             |
-| C-19     | Tìm kiếm đơn hàng               |                                             |
-| **C-23** | Chat tư vấn realtime            |                                             |
+| Mã       | Chức năng                       | Ghi chú                                |
+|----------|---------------------------------|----------------------------------------|
+| ~~C-01~~ | ~~Đăng nhập~~                   | ~~Sử dụng số điện thoại để đăng nhập~~ |
+| ~~C-02~~ | ~~Đăng xuất~~                   |                                        |
+| **C-03** | Đặt hàng                        | Thanh toán trực tuyến                  |
+| **C-06** | Nhận email xác nhận đơn hàng    | Tự động sau khi thanh toán thành công  |
+| C-07     | Xem lịch sử đơn hàng            |                                        |
+| C-08     | Xem chi tiết đơn hàng           |                                        |
+| C-09     | Hủy đơn hàng                    | Chỉ được hủy khi đơn chưa được xử lý   |
+| ~~C-12~~ | ~~Xem thông tin cá nhân~~       |                                        |
+| ~~C-13~~ | ~~Cập nhật thông tin cá nhân~~  |                                        |
+| ~~C-14~~ | ~~Đổi mật khẩu~~                |                                        |
+| **C-15** | Xem danh sách địa chỉ giao hàng |                                        |
+| **C-16** | Thêm địa chỉ giao hàng          |                                        |
+| **C-17** | Cập nhật địa chỉ giao hàng      |                                        |
+| **C-18** | Xóa địa chỉ giao hàng           |                                        |
+| C-19     | Tìm kiếm đơn hàng               |                                        |
+| **C-23** | Chat tư vấn realtime            |                                        |
 
 ## III. Employee (Nhân viên bán hàng)
 
-| Mã       | Chức năng                      | Ghi chú |
-|----------|--------------------------------|---------|
-| **E-01** | Đăng nhập Admin Panel          |         |
-| **E-02** | Đăng xuất Admin Panel          |         |
-| E-03     | Xem profile cá nhân            |         |
-| E-04     | Cập nhật profile cá nhân       |         |
-| E-05     | Đổi mật khẩu                   |         |
-| E-06     | Xem danh sách đơn hàng         |         |
-| E-07     | Xem chi tiết đơn hàng          |         |
-| E-08     | Cập nhật trạng thái đơn hàng   |         |
-| E-09     | Xem danh sách yêu cầu hoàn trả |         |
-| E-10     | Xem chi tiết yêu cầu hoàn trả  |         |
-| E-11     | Duyệt yêu cầu hoàn trả         |         |
-| E-12     | Từ chối yêu cầu hoàn trả       |         |
-| E-13     | Nhận thông báo đơn hàng mới    |         |
-| E-14     | Chat tư vấn khách hàng         |         |
+| Mã       | Chức năng                    | Ghi chú                     |
+|----------|------------------------------|-----------------------------|
+| **E-01** | Đăng nhập Admin Panel        |                             |
+| **E-02** | Đăng xuất Admin Panel        |                             |
+| E-03     | Xem profile cá nhân          |                             |
+| E-04     | Cập nhật profile cá nhân     |                             |
+| E-05     | Đổi mật khẩu                 |                             |
+| E-06     | Xem danh sách đơn hàng       |                             |
+| E-07     | Xem chi tiết đơn hàng        | Bao gồm thông tin giao dịch |
+| E-08     | Cập nhật trạng thái đơn hàng |                             |
+| E-09     | Tìm kiếm đơn hàng            |                             |
+| E-13     | Nhận thông báo đơn hàng mới  |                             |
+| E-14     | Chat tư vấn khách hàng       |                             |
 
 ## IV. Admin (Quản trị viên)
 
@@ -89,14 +84,15 @@
 
 ### 4.2. Quản lý tài khoản nhân viên / admin
 
-| Mã   | Chức năng                     | Ghi chú                                      |
-|------|-------------------------------|----------------------------------------------|
-| A-15 | Xem danh sách tài khoản       |                                              |
-| A-16 | Xem chi tiết tài khoản        |                                              |
-| A-17 | Tạo tài khoản nhân viên/admin |                                              |
-| A-18 | Cập nhật tài khoản            |                                              |
-| A-19 | Khôi phục mật khẩu            | Admin tự đặt lại mật khẩu cho nhân viên      |
-| A-20 | Vô hiệu hóa tài khoản         | Tài khoản bị vô hiệu hóa không thể đăng nhập |
+| Mã       | Chức năng                     | Ghi chú                                      |
+|----------|-------------------------------|----------------------------------------------|
+| **A-15** | Xem danh sách tài khoản       |                                              |
+| **A-16** | Xem chi tiết tài khoản        |                                              |
+| **A-17** | Tạo tài khoản nhân viên/admin |                                              |
+| **A-18** | Cập nhật tài khoản            |                                              |
+| **A-19** | Khôi phục mật khẩu            |                                              |
+| **A-20** | Vô hiệu hóa tài khoản         | Tài khoản bị vô hiệu hóa không thể đăng nhập |
+| **A-24** | Tìm kiếm tài khoản            |                                              |
 
 ### 4.3. Quản lý khách hàng
 
@@ -104,37 +100,26 @@
 |------|--------------------------|---------|
 | A-21 | Xem danh sách khách hàng |         |
 | A-22 | Xem chi tiết khách hàng  |         |
-| A-22 | Tìm kiếm khách hàng      |         |
-
-### 4.4. Quản lý đơn hàng
-
-| Mã   | Chức năng                    | Ghi chú |
-|------|------------------------------|---------|
-| A-23 | Xem danh sách đơn hàng       |         |
-| A-24 | Xem chi tiết đơn hàng        |         |
-| A-25 | Cập nhật trạng thái đơn hàng |         |
-| A-26 | Tìm kiếm đơn hàng            |         |
+| A-23 | Tìm kiếm khách hàng      |         |
 
 ### 4.5. Misc
 
 | Mã       | Chức năng              | Ghi chú |
 |----------|------------------------|---------|
-| A-27     | Xem profile admin      |         |
-| A-28     | Cập nhật profile admin |         |
 | **A-29** | Xem Dashboard thống kê |         |
 
 ## V. Hệ thống
 
-| Mã       | Chức năng                                   | Ghi chú                                              |
-|----------|---------------------------------------------|------------------------------------------------------|
-| S-01     | Xác thực JWT                                |                                                      |
-| S-02     | Quản lý session qua Redis                   |                                                      |
-| S-03     | Caching dữ liệu Redis                       |                                                      |
-| S-04     | Rate Limiting (Server)                      |                                                      |
-| S-05     | Rate Limiter (Client)                       |                                                      |
-| S-06     | Gửi email xác thực, quên mật khẩu, đơn hàng | Dùng cho G-10, G-11, C-06                            |
-| ~~S-07~~ | ~~Gửi mã xác thực qua SMS~~                 | ~~Dùng cho G-10, G-11~~                              |
-| S-08     | Retry & Circuit Breaker                     |                                                      |
-| S-09     | WebSocket (Chat + Thông báo)                | Dùng cho C-23, C-24, E-13, E-14                      |
-| ~~S-10~~ | ~~Lưu trữ Azure Blob Storage~~              | ~~Dùng cho A-06~~                                    |
-| S-11     | Sử dụng transaction                         | Các thao tác ghi quan trọng phải sử dụng transaction |
+| Mã       | Chức năng                                   | Ghi chú                                                  |
+|----------|---------------------------------------------|----------------------------------------------------------|
+| **S-01** | Xác thực JWT                                |                                                          |
+| ~~S-02~~ | ~~Quản lý session qua Redis~~               |                                                          |
+| S-03     | Caching dữ liệu Redis                       |                                                          |
+| S-04     | Rate Limiting (Server)                      |                                                          |
+| S-05     | Rate Limiter (Client)                       |                                                          |
+| **S-06** | Gửi email xác thực, quên mật khẩu, đơn hàng | Dùng cho G-10, G-11, C-06                                |
+| ~~S-07~~ | ~~Gửi mã xác thực qua SMS~~                 | ~~Dùng cho G-10, G-11~~                                  |
+| S-08     | Retry & Circuit Breaker                     |                                                          |
+| S-09     | WebSocket (Chat + Thông báo)                | Dùng cho C-23, C-24, E-13, E-14                          |
+| ~~S-10~~ | ~~Lưu trữ Azure Blob Storage~~              | ~~Dùng cho A-06~~                                        |
+| ~~S-11~~ | ~~Sử dụng transaction~~                     | ~~Các thao tác ghi quan trọng phải sử dụng transaction~~ |
