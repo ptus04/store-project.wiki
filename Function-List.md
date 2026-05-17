@@ -90,7 +90,6 @@
 | **A-16** | Xem chi tiết tài khoản        |                                              |
 | **A-17** | Tạo tài khoản nhân viên/admin |                                              |
 | **A-18** | Cập nhật tài khoản            |                                              |
-| **A-19** | Khôi phục mật khẩu            |                                              |
 | **A-20** | Vô hiệu hóa tài khoản         | Tài khoản bị vô hiệu hóa không thể đăng nhập |
 | **A-24** | Tìm kiếm tài khoản            |                                              |
 
