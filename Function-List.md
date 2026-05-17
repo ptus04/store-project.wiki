@@ -40,8 +40,8 @@
 
 | Mã       | Chức năng                    | Ghi chú                     |
 |----------|------------------------------|-----------------------------|
-| **E-01** | Đăng nhập Admin Panel        |                             |
-| **E-02** | Đăng xuất Admin Panel        |                             |
+| ~~E-01~~ | ~~Đăng nhập Admin Panel~~    |                             |
+| ~~E-02~~ | ~~Đăng xuất Admin Panel~~    |                             |
 | E-03     | Xem profile cá nhân          |                             |
 | E-04     | Cập nhật profile cá nhân     |                             |
 | E-05     | Đổi mật khẩu                 |                             |
@@ -103,9 +103,9 @@
 
 ### 4.5. Misc
 
-| Mã       | Chức năng              | Ghi chú |
-|----------|------------------------|---------|
-| **A-29** | Xem Dashboard thống kê |         |
+| Mã       | Chức năng                  | Ghi chú |
+|----------|----------------------------|---------|
+| ~~A-29~~ | ~~Xem Dashboard thống kê~~ |         |
 
 ## V. Hệ thống
 
