@@ -2,16 +2,16 @@
 
 ## I. Guest (Khách hàng vãng lai)
 
-| Mã       | Chức năng                      | Ghi chú                                                            |
-|----------|--------------------------------|--------------------------------------------------------------------|
-| ~~G-01~~ | ~~Xem trang chủ~~              | ~~Hiển thị sản phẩm nổi bật, sản phẩm mới~~                        |
-| ~~G-02~~ | ~~Xem danh sách sản phẩm~~     | ~~Hiển thị tất cả sản phẩm, có phân trang, cho phép sắp xếp~~      |
-| ~~G-03~~ | ~~Tìm kiếm sản phẩm theo tên~~ | ~~Có phân trang, cho phép sắp xếp~~                                |
-| ~~G-04~~ | ~~Lọc sản phẩm theo danh mục~~ | ~~Lọc theo danh mục từ sidebar/navbar~~                            |
-| ~~G-05~~ | ~~Xem chi tiết sản phẩm~~      | ~~Hiển thị thông tin kèm hình ảnh sản phẩm~~                       |
-| **G-07** | Quản lý giỏ hàng               | Bao gồm: xem, thêm, xóa, cập nhật số lượng sản phẩm trong giỏ hàng |
-| ~~G-08~~ | ~~Đăng ký tài khoản~~          |                                                                    |
-| ~~G-09~~ | ~~Quên mật khẩu~~              | ~~Nhập OTP để đặt lại mật khẩu mới~~                               |
+| Mã       | Chức năng                      | Ghi chú                                                                |
+|----------|--------------------------------|------------------------------------------------------------------------|
+| ~~G-01~~ | ~~Xem trang chủ~~              | ~~Hiển thị sản phẩm nổi bật, sản phẩm mới~~                            |
+| ~~G-02~~ | ~~Xem danh sách sản phẩm~~     | ~~Hiển thị tất cả sản phẩm, có phân trang, cho phép sắp xếp~~          |
+| ~~G-03~~ | ~~Tìm kiếm sản phẩm theo tên~~ | ~~Có phân trang, cho phép sắp xếp~~                                    |
+| ~~G-04~~ | ~~Lọc sản phẩm theo danh mục~~ | ~~Lọc theo danh mục từ sidebar/navbar~~                                |
+| ~~G-05~~ | ~~Xem chi tiết sản phẩm~~      | ~~Hiển thị thông tin kèm hình ảnh sản phẩm~~                           |
+| ~~G-07~~ | ~~Quản lý giỏ hàng~~           | ~~Bao gồm: xem, thêm, xóa, cập nhật số lượng sản phẩm trong giỏ hàng~~ |
+| ~~G-08~~ | ~~Đăng ký tài khoản~~          |                                                                        |
+| ~~G-09~~ | ~~Quên mật khẩu~~              | ~~Nhập OTP để đặt lại mật khẩu mới~~                                   |
 
 ## II. Customer (Khách hàng đã đăng nhập)
 
@@ -23,9 +23,9 @@
 | ~~C-02~~ | ~~Đăng xuất~~                   |                                        |
 | **C-03** | Đặt hàng                        | Thanh toán trực tuyến                  |
 | **C-06** | Nhận email xác nhận đơn hàng    | Tự động sau khi thanh toán thành công  |
-| C-07     | Xem lịch sử đơn hàng            |                                        |
-| C-08     | Xem chi tiết đơn hàng           |                                        |
-| C-09     | Hủy đơn hàng                    | Chỉ được hủy khi đơn chưa được xử lý   |
+| **C-07** | Xem lịch sử đơn hàng            |                                        |
+| **C-08** | Xem chi tiết đơn hàng           |                                        |
+| **C-09** | Hủy đơn hàng                    | Chỉ được hủy khi đơn chưa được xử lý   |
 | ~~C-12~~ | ~~Xem thông tin cá nhân~~       |                                        |
 | ~~C-13~~ | ~~Cập nhật thông tin cá nhân~~  |                                        |
 | ~~C-14~~ | ~~Đổi mật khẩu~~                |                                        |
@@ -33,7 +33,7 @@
 | **C-16** | Thêm địa chỉ giao hàng          |                                        |
 | **C-17** | Cập nhật địa chỉ giao hàng      |                                        |
 | **C-18** | Xóa địa chỉ giao hàng           |                                        |
-| C-19     | Tìm kiếm đơn hàng               |                                        |
+| **C-19** | Tìm kiếm đơn hàng               |                                        |
 | **C-23** | Chat tư vấn realtime            |                                        |
 
 ## III. Employee (Nhân viên bán hàng)
@@ -50,7 +50,7 @@
 | E-08     | Cập nhật trạng thái đơn hàng |                             |
 | E-09     | Tìm kiếm đơn hàng            |                             |
 | E-13     | Nhận thông báo đơn hàng mới  |                             |
-| E-14     | Chat tư vấn khách hàng       |                             |
+| **E-14** | Chat tư vấn khách hàng       |                             |
 
 ## IV. Admin (Quản trị viên)
 
