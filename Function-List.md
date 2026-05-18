@@ -6,7 +6,7 @@
 |----------|--------------------------------|--------------------------------------------------------------------|
 | ~~G-01~~ | ~~Xem trang chủ~~              | ~~Hiển thị sản phẩm nổi bật, sản phẩm mới~~                        |
 | ~~G-02~~ | ~~Xem danh sách sản phẩm~~     | ~~Hiển thị tất cả sản phẩm, có phân trang, cho phép sắp xếp~~      |
-| **G-03** | Tìm kiếm sản phẩm theo tên     | Có phân trang, cho phép sắp xếp                                    |
+| ~~G-03~~ | ~~Tìm kiếm sản phẩm theo tên~~ | ~~Có phân trang, cho phép sắp xếp~~                                |
 | ~~G-04~~ | ~~Lọc sản phẩm theo danh mục~~ | ~~Lọc theo danh mục từ sidebar/navbar~~                            |
 | ~~G-05~~ | ~~Xem chi tiết sản phẩm~~      | ~~Hiển thị thông tin kèm hình ảnh sản phẩm~~                       |
 | **G-07** | Quản lý giỏ hàng               | Bao gồm: xem, thêm, xóa, cập nhật số lượng sản phẩm trong giỏ hàng |
@@ -42,9 +42,9 @@
 |----------|------------------------------|-----------------------------|
 | ~~E-01~~ | ~~Đăng nhập Admin Panel~~    |                             |
 | ~~E-02~~ | ~~Đăng xuất Admin Panel~~    |                             |
-| E-03     | Xem profile cá nhân          |                             |
-| E-04     | Cập nhật profile cá nhân     |                             |
-| E-05     | Đổi mật khẩu                 |                             |
+| **E-03** | Xem profile cá nhân          |                             |
+| **E-04** | Cập nhật profile cá nhân     |                             |
+| **E-05** | Đổi mật khẩu                 |                             |
 | E-06     | Xem danh sách đơn hàng       |                             |
 | E-07     | Xem chi tiết đơn hàng        | Bao gồm thông tin giao dịch |
 | E-08     | Cập nhật trạng thái đơn hàng |                             |
@@ -58,29 +58,29 @@
 
 ### 4.1. Quản lý sản phẩm
 
-| Mã       | Chức năng                       | Ghi chú                                               |
-|----------|---------------------------------|-------------------------------------------------------|
-| **A-01** | Xem danh sách sản phẩm          |                                                       |
-| **A-02** | Xem chi tiết sản phẩm           |                                                       |
-| **A-03** | Thêm sản phẩm mới               |                                                       |
-| **A-04** | Cập nhật sản phẩm               |                                                       |
-| **A-05** | Ẩn sản phẩm (xóa mềm)           | Sản phẩm đã có trong đơn hàng cũ vẫn được giữ nguyên  |
-| **A-06** | Thêm hình ảnh sản phẩm          | Lưu trữ trên Azure Blob Storage                       |
-| **A-07** | Xóa hình ảnh sản phẩm           |                                                       |
-| **A-32** | Cập nhật giảm giá sản phẩm      |                                                       |
-| **A-08** | Xem danh sách danh mục          |                                                       |
-| **A-09** | Thêm danh mục sản phẩm          |                                                       |
-| **A-10** | Cập nhật danh mục sản phẩm      |                                                       |
-| **A-11** | Ẩn danh mục sản phẩm            |                                                       |
-| **A-12** | Xem danh sách size sản phẩm     |                                                       |
-| **A-13** | Thêm size sản phẩm              |                                                       |
-| **A-33** | Cập nhật số lượng size sản phẩm |                                                       |
-| **A-14** | Vô hiệu hóa size sản phẩm       | Không thể vô hiệu hóa nếu size đang có hàng trong kho |
-| A-34     | Xem danh sách tin nổi bật       |                                                       |
-| A-35     | Xem chi tiết tin nổi bật        |                                                       |
-| A-36     | Thêm tin nổi bật                |                                                       |
-| A-37     | Cập nhật tin nổi bật            |                                                       |
-| A-38     | Xóa tin nổi bật                 |                                                       |
+| Mã       | Chức năng                       | Ghi chú                                              |
+|----------|---------------------------------|------------------------------------------------------|
+| **A-01** | Xem danh sách sản phẩm          |                                                      |
+| **A-02** | Xem chi tiết sản phẩm           |                                                      |
+| **A-03** | Thêm sản phẩm mới               |                                                      |
+| **A-04** | Cập nhật sản phẩm               |                                                      |
+| **A-05** | Ẩn sản phẩm (xóa mềm)           | Sản phẩm đã có trong đơn hàng cũ vẫn được giữ nguyên |
+| **A-06** | Thêm hình ảnh sản phẩm          | Lưu trữ trên Azure Blob Storage                      |
+| **A-07** | Xóa hình ảnh sản phẩm           |                                                      |
+| **A-32** | Cập nhật giảm giá sản phẩm      |                                                      |
+| **A-08** | Xem danh sách danh mục          |                                                      |
+| **A-09** | Thêm danh mục sản phẩm          |                                                      |
+| **A-10** | Cập nhật danh mục sản phẩm      |                                                      |
+| **A-11** | Ẩn danh mục sản phẩm            |                                                      |
+| **A-12** | Xem danh sách size sản phẩm     |                                                      |
+| **A-13** | Thêm size sản phẩm              |                                                      |
+| **A-33** | Cập nhật số lượng size sản phẩm |                                                      |
+| **A-14** | Xóa size sản phẩm               |                                                      |
+| A-34     | Xem danh sách tin nổi bật       |                                                      |
+| A-35     | Xem chi tiết tin nổi bật        |                                                      |
+| A-36     | Thêm tin nổi bật                |                                                      |
+| A-37     | Cập nhật tin nổi bật            |                                                      |
+| A-38     | Xóa tin nổi bật                 |                                                      |
 
 ### 4.2. Quản lý tài khoản nhân viên / admin
 
@@ -109,16 +109,15 @@
 
 ## V. Hệ thống
 
-| Mã       | Chức năng                                   | Ghi chú                                                  |
-|----------|---------------------------------------------|----------------------------------------------------------|
-| **S-01** | Xác thực JWT                                |                                                          |
-| ~~S-02~~ | ~~Quản lý session qua Redis~~               |                                                          |
-| S-03     | Caching dữ liệu Redis                       |                                                          |
-| S-04     | Rate Limiting (Server)                      |                                                          |
-| S-05     | Rate Limiter (Client)                       |                                                          |
-| **S-06** | Gửi email xác thực, quên mật khẩu, đơn hàng | Dùng cho G-10, G-11, C-06                                |
-| ~~S-07~~ | ~~Gửi mã xác thực qua SMS~~                 | ~~Dùng cho G-10, G-11~~                                  |
-| S-08     | Retry & Circuit Breaker                     |                                                          |
-| S-09     | WebSocket (Chat + Thông báo)                | Dùng cho C-23, C-24, E-13, E-14                          |
-| ~~S-10~~ | ~~Lưu trữ Azure Blob Storage~~              | ~~Dùng cho A-06~~                                        |
-| ~~S-11~~ | ~~Sử dụng transaction~~                     | ~~Các thao tác ghi quan trọng phải sử dụng transaction~~ |
+| Mã       | Chức năng                      | Ghi chú                                                  |
+|----------|--------------------------------|----------------------------------------------------------|
+| ~~S-01~~ | Xác thực JWT                   |                                                          |
+| ~~S-02~~ | ~~Quản lý session qua Redis~~  |                                                          |
+| S-03     | Caching dữ liệu Redis          |                                                          |
+| S-04     | Rate Limiting (Server)         |                                                          |
+| S-05     | Rate Limiter (Client)          |                                                          |
+| ~~S-07~~ | ~~Gửi mã xác thực qua SMS~~    | ~~Dùng cho G-10, G-11~~                                  |
+| S-08     | Retry & Circuit Breaker        |                                                          |
+| S-09     | WebSocket (Chat + Thông báo)   | Dùng cho C-23, C-24, E-13, E-14                          |
+| ~~S-10~~ | ~~Lưu trữ Azure Blob Storage~~ | ~~Dùng cho A-06~~                                        |
+| ~~S-11~~ | ~~Sử dụng transaction~~        | ~~Các thao tác ghi quan trọng phải sử dụng transaction~~ |
