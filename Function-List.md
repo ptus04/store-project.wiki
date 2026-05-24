@@ -1,125 +1,453 @@
-# Danh sách Chức năng — Website Bán Thời Trang Trực Tuyến
+<h1>Danh sách Chức năng — Website Bán Thời Trang Trực Tuyến SLY Clothing</h1>
 
-<h2>Danh sách Chức năng</h2>
+<h2>G. Khách hàng vãng lai</h2>
 
-## I. Guest (Khách hàng vãng lai)
+<table>
+    <thead>
+    <tr>
+        <th>Mã</th>
+        <th>Chức năng</th>
+        <th>Trạng thái</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>G-01</td>
+        <td>Xem trang chủ</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>G-02</td>
+        <td>Xem danh sách sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>G-03</td>
+        <td>Tìm kiếm sản phẩm theo tên</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>G-04</td>
+        <td>Lọc sản phẩm theo danh mục</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>G-05</td>
+        <td>Xem chi tiết sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>G-07a</td>
+        <td>Thêm sản phẩm vào giỏ hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>G-07b</td>
+        <td>Chỉnh sửa giỏ hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>G-08</td>
+        <td>Đăng ký tài khoản</td>
+        <td>&check;</td>
+    </tr>
+    </tbody>
+</table>
 
-| Mã       | Chức năng                      | Ghi chú                                                                |
-|----------|--------------------------------|------------------------------------------------------------------------|
-| ~~G-01~~ | ~~Xem trang chủ~~              | ~~Hiển thị sản phẩm nổi bật, sản phẩm mới~~                            |
-| ~~G-02~~ | ~~Xem danh sách sản phẩm~~     | ~~Hiển thị tất cả sản phẩm, có phân trang, cho phép sắp xếp~~          |
-| ~~G-03~~ | ~~Tìm kiếm sản phẩm theo tên~~ | ~~Có phân trang, cho phép sắp xếp~~                                    |
-| ~~G-04~~ | ~~Lọc sản phẩm theo danh mục~~ | ~~Lọc theo danh mục từ sidebar/navbar~~                                |
-| ~~G-05~~ | ~~Xem chi tiết sản phẩm~~      | ~~Hiển thị thông tin kèm hình ảnh sản phẩm~~                           |
-| ~~G-07~~ | ~~Quản lý giỏ hàng~~           | ~~Bao gồm: xem, thêm, xóa, cập nhật số lượng sản phẩm trong giỏ hàng~~ |
-| ~~G-08~~ | ~~Đăng ký tài khoản~~          |                                                                        |
-| ~~G-09~~ | ~~Quên mật khẩu~~              | ~~Nhập OTP để đặt lại mật khẩu mới~~                                   |
+<h2>C. Khách hàng</h2>
+<sub>Kế thừa toàn bộ chức năng của Khách hàng vãng lai.</sub>
 
-## II. Customer (Khách hàng đã đăng nhập)
+<table>
+    <thead>
+    <tr>
+        <th>Mã</th>
+        <th>Chức năng</th>
+        <th>Trạng thái</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>C-01</td>
+        <td>Đăng nhập</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>C-02</td>
+        <td>Đăng xuất</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>C-03</td>
+        <td>Đặt hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>C-06</td>
+        <td>Nhận email xác nhận đơn hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>C-07</td>
+        <td>Xem lịch sử đơn hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>C-08</td>
+        <td>Xem chi tiết đơn hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>C-09</td>
+        <td>Hủy đơn hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>C-12</td>
+        <td>Xem thông tin cá nhân</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>C-13</td>
+        <td>Cập nhật thông tin cá nhân</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>C-14</td>
+        <td>Đổi mật khẩu</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>C-15</td>
+        <td>Xem danh sách địa chỉ giao hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>C-16</td>
+        <td>Thêm địa chỉ giao hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>C-17</td>
+        <td>Cập nhật địa chỉ giao hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>C-18</td>
+        <td>Xóa địa chỉ giao hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>C-19</td>
+        <td>Tìm kiếm đơn hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>C-23</td>
+        <td>Chat tư vấn realtime</td>
+        <td>&check;</td>
+    </tr>
+    </tbody>
+</table>
 
-*Kế thừa toàn bộ chức năng của Guest.*
+<h2>E. Nhân viên bán hàng</h2>
 
-| Mã       | Chức năng                       | Ghi chú                                |
-|----------|---------------------------------|----------------------------------------|
-| ~~C-01~~ | ~~Đăng nhập~~                   | ~~Sử dụng số điện thoại để đăng nhập~~ |
-| ~~C-02~~ | ~~Đăng xuất~~                   |                                        |
-| **C-03** | Đặt hàng                        | Thanh toán trực tuyến                  |
-| **C-06** | Nhận email xác nhận đơn hàng    | Tự động sau khi thanh toán thành công  |
-| **C-07** | Xem lịch sử đơn hàng            |                                        |
-| **C-08** | Xem chi tiết đơn hàng           |                                        |
-| **C-09** | Hủy đơn hàng                    | Chỉ được hủy khi đơn chưa được xử lý   |
-| ~~C-12~~ | ~~Xem thông tin cá nhân~~       |                                        |
-| ~~C-13~~ | ~~Cập nhật thông tin cá nhân~~  |                                        |
-| ~~C-14~~ | ~~Đổi mật khẩu~~                |                                        |
-| **C-15** | Xem danh sách địa chỉ giao hàng |                                        |
-| **C-16** | Thêm địa chỉ giao hàng          |                                        |
-| **C-17** | Cập nhật địa chỉ giao hàng      |                                        |
-| **C-18** | Xóa địa chỉ giao hàng           |                                        |
-| **C-19** | Tìm kiếm đơn hàng               |                                        |
-| **C-23** | Chat tư vấn realtime            |                                        |
+<table>
+    <thead>
+    <tr>
+        <th>Mã</th>
+        <th>Chức năng</th>
+        <th>Trạng thái</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>E-01</td>
+        <td>Đăng nhập Admin Panel</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>E-02</td>
+        <td>Đăng xuất Admin Panel</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>E-03</td>
+        <td>Xem profile cá nhân</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>E-04</td>
+        <td>Cập nhật profile cá nhân</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>E-05</td>
+        <td>Đổi mật khẩu</td>
+        <td>&cross;</td>
+    </tr>
+    <tr>
+        <td>E-06</td>
+        <td>Xem danh sách đơn hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>E-07</td>
+        <td>Xem chi tiết đơn hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>E-08</td>
+        <td>Cập nhật trạng thái đơn hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>E-09</td>
+        <td>Tìm kiếm đơn hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>E-13</td>
+        <td>Nhận thông báo đơn hàng mới</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>E-14</td>
+        <td>Chat tư vấn khách hàng</td>
+        <td>&check;</td>
+    </tr>
+    </tbody>
+</table>
 
-## III. Employee (Nhân viên bán hàng)
+<h2>A. Quản trị viên</h2>
+<sub>Kế thừa toàn bộ chức năng của Employee.</sub>
 
-| Mã       | Chức năng                    | Ghi chú                     |
-|----------|------------------------------|-----------------------------|
-| ~~E-01~~ | ~~Đăng nhập Admin Panel~~    |                             |
-| ~~E-02~~ | ~~Đăng xuất Admin Panel~~    |                             |
-| **E-03** | Xem profile cá nhân          |                             |
-| **E-04** | Cập nhật profile cá nhân     |                             |
-| **E-05** | Đổi mật khẩu                 |                             |
-| E-06     | Xem danh sách đơn hàng       |                             |
-| E-07     | Xem chi tiết đơn hàng        | Bao gồm thông tin giao dịch |
-| E-08     | Cập nhật trạng thái đơn hàng |                             |
-| E-09     | Tìm kiếm đơn hàng            |                             |
-| E-13     | Nhận thông báo đơn hàng mới  |                             |
-| **E-14** | Chat tư vấn khách hàng       |                             |
+<table>
+    <thead>
+    <tr>
+        <th>Mã</th>
+        <th>Chức năng</th>
+        <th>Trạng thái</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>A-01</td>
+        <td>Xem danh sách sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-02</td>
+        <td>Xem chi tiết sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-03</td>
+        <td>Thêm sản phẩm mới</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-04</td>
+        <td>Cập nhật sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-05</td>
+        <td>Xóa mềm sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-06</td>
+        <td>Thêm hình ảnh sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-07</td>
+        <td>Xóa hình ảnh sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-32</td>
+        <td>Cập nhật giảm giá sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-08</td>
+        <td>Xem danh sách danh mục</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-09</td>
+        <td>Thêm danh mục sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-10</td>
+        <td>Cập nhật danh mục sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-11</td>
+        <td>Xóa danh mục sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-12</td>
+        <td>Xem danh sách size sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-13</td>
+        <td>Thêm size sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-33</td>
+        <td>Cập nhật số lượng size sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-14</td>
+        <td>Xóa size sản phẩm</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-34</td>
+        <td>Xem danh sách tin nổi bật</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-35</td>
+        <td>Xem chi tiết tin nổi bật</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-36</td>
+        <td>Thêm tin nổi bật</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-37</td>
+        <td>Cập nhật tin nổi bật</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-38</td>
+        <td>Xóa tin nổi bật</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-15</td>
+        <td>Xem danh sách tài khoản</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-16</td>
+        <td>Xem chi tiết tài khoản</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-17</td>
+        <td>Tạo tài khoản nhân viên/admin</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-18</td>
+        <td>Cập nhật tài khoản</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-20</td>
+        <td>Vô hiệu hóa tài khoản</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-24</td>
+        <td>Tìm kiếm tài khoản</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-21</td>
+        <td>Xem danh sách khách hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-22</td>
+        <td>Xem chi tiết khách hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-23</td>
+        <td>Tìm kiếm khách hàng</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>A-29</td>
+        <td>Xem Dashboard thống kê</td>
+        <td>&check;</td>
+    </tr>
+    </tbody>
+</table>
 
-## IV. Admin (Quản trị viên)
+<h2>S. Hệ thống</h2>
 
-*Kế thừa toàn bộ chức năng của Employee.*
-
-### 4.1. Quản lý sản phẩm
-
-| Mã       | Chức năng                       | Ghi chú                                              |
-|----------|---------------------------------|------------------------------------------------------|
-| **A-01** | Xem danh sách sản phẩm          |                                                      |
-| **A-02** | Xem chi tiết sản phẩm           |                                                      |
-| **A-03** | Thêm sản phẩm mới               |                                                      |
-| **A-04** | Cập nhật sản phẩm               |                                                      |
-| **A-05** | Ẩn sản phẩm (xóa mềm)           | Sản phẩm đã có trong đơn hàng cũ vẫn được giữ nguyên |
-| **A-06** | Thêm hình ảnh sản phẩm          | Lưu trữ trên Azure Blob Storage                      |
-| **A-07** | Xóa hình ảnh sản phẩm           |                                                      |
-| **A-32** | Cập nhật giảm giá sản phẩm      |                                                      |
-| **A-08** | Xem danh sách danh mục          |                                                      |
-| **A-09** | Thêm danh mục sản phẩm          |                                                      |
-| **A-10** | Cập nhật danh mục sản phẩm      |                                                      |
-| **A-11** | Ẩn danh mục sản phẩm            |                                                      |
-| **A-12** | Xem danh sách size sản phẩm     |                                                      |
-| **A-13** | Thêm size sản phẩm              |                                                      |
-| **A-33** | Cập nhật số lượng size sản phẩm |                                                      |
-| **A-14** | Xóa size sản phẩm               |                                                      |
-| A-34     | Xem danh sách tin nổi bật       |                                                      |
-| A-35     | Xem chi tiết tin nổi bật        |                                                      |
-| A-36     | Thêm tin nổi bật                |                                                      |
-| A-37     | Cập nhật tin nổi bật            |                                                      |
-| A-38     | Xóa tin nổi bật                 |                                                      |
-
-### 4.2. Quản lý tài khoản nhân viên / admin
-
-| Mã       | Chức năng                     | Ghi chú                                      |
-|----------|-------------------------------|----------------------------------------------|
-| **A-15** | Xem danh sách tài khoản       |                                              |
-| **A-16** | Xem chi tiết tài khoản        |                                              |
-| **A-17** | Tạo tài khoản nhân viên/admin |                                              |
-| **A-18** | Cập nhật tài khoản            |                                              |
-| **A-20** | Vô hiệu hóa tài khoản         | Tài khoản bị vô hiệu hóa không thể đăng nhập |
-| **A-24** | Tìm kiếm tài khoản            |                                              |
-
-### 4.3. Quản lý khách hàng
-
-| Mã       | Chức năng                | Ghi chú |
-|----------|--------------------------|---------|
-| **A-21** | Xem danh sách khách hàng |         |
-| **A-22** | Xem chi tiết khách hàng  |         |
-| **A-23** | Tìm kiếm khách hàng      |         |
-
-### 4.5. Misc
-
-| Mã       | Chức năng                  | Ghi chú |
-|----------|----------------------------|---------|
-| ~~A-29~~ | ~~Xem Dashboard thống kê~~ |         |
-
-## V. Hệ thống
-
-| Mã       | Chức năng                      | Ghi chú                                                  |
-|----------|--------------------------------|----------------------------------------------------------|
-| ~~S-01~~ | Xác thực JWT                   |                                                          |
-| ~~S-02~~ | ~~Quản lý session qua Redis~~  |                                                          |
-| S-03     | Caching dữ liệu Redis          |                                                          |
-| S-04     | Rate Limiting (Server)         |                                                          |
-| S-05     | Rate Limiter (Client)          |                                                          |
-| ~~S-07~~ | ~~Gửi mã xác thực qua SMS~~    | ~~Dùng cho G-10, G-11~~                                  |
-| S-08     | Retry & Circuit Breaker        |                                                          |
-| S-09     | WebSocket (Chat + Thông báo)   | Dùng cho C-23, C-24, E-13, E-14                          |
-| ~~S-10~~ | ~~Lưu trữ Azure Blob Storage~~ | ~~Dùng cho A-06~~                                        |
-| ~~S-11~~ | ~~Sử dụng transaction~~        | ~~Các thao tác ghi quan trọng phải sử dụng transaction~~ |
+<table>
+    <thead>
+    <tr>
+        <th>Mã</th>
+        <th>Chức năng</th>
+        <th>Trạng thái</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>S-01</td>
+        <td>Xác thực JWT</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>S-02</td>
+        <td>Quản lý session qua Redis</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>S-03</td>
+        <td>Caching dữ liệu Redis</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>S-04</td>
+        <td>Rate Limiting (Server)</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>S-05</td>
+        <td>Rate Limiter (Client)</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>S-07</td>
+        <td>Gửi mã xác thực qua SMS</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>S-08</td>
+        <td>Retry & Circuit Breaker</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>S-09</td>
+        <td>WebSocket (Chat + Thông báo)</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>S-10</td>
+        <td>Lưu trữ Azure Blob Storage</td>
+        <td>&check;</td>
+    </tr>
+    <tr>
+        <td>S-11</td>
+        <td>Sử dụng transaction</td>
+        <td>&check;</td>
+    </tr>
+    </tbody>
+</table>
