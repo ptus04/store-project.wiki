@@ -1,5 +1,7 @@
 # Danh sách Chức năng — Website Bán Thời Trang Trực Tuyến
 
+<h2>Danh sách Chức năng</h2>
+
 ## I. Guest (Khách hàng vãng lai)
 
 | Mã       | Chức năng                      | Ghi chú                                                                |
